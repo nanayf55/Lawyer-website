@@ -1,37 +1,872 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>Biography |Virgil B.Pothier </title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Learn about Virgil B. Pothier, Legal Practitioner, his professional approach and commitment to legal service.">
+
+    <meta name="author" content="Virgil B. Pothier">
+
+    <title>Biography | Virgil B. Pothier</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+
+        /* RESET */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f8f7f3;
+            color: #263443;
+            line-height: 1.7;
+        }
+
+        :root {
+            --navy: #101f30;
+            --navy-light: #1b3045;
+            --gold: #c5a46d;
+            --cream: #f8f7f3;
+            --white: #ffffff;
+            --gray: #697581;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+
+        /* HEADER */
+
+        header {
+            background: var(--navy);
+            color: white;
+        }
+
+        .navbar {
+            min-height: 90px;
+            width: 90%;
+            max-width: 1250px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .logo h1 {
+            font-size: 25px;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--gold);
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #e1e6eb;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--gold);
+        }
+
+        .nav-contact {
+            border: 1px solid var(--gold);
+            padding: 11px 20px;
+            color: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 8px 12px;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+
+        /* PAGE HERO */
+
+        .page-hero {
+            background:
+                linear-gradient(
+                    rgba(8, 22, 36, 0.88),
+                    rgba(8, 22, 36, 0.88)
+                ),
+                url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1800&q=85');
+
+            background-size: cover;
+            background-position: center;
+
+            padding: 110px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .page-hero span {
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .page-hero h2 {
+            font-size: clamp(40px, 6vw, 65px);
+            margin: 20px 0;
+        }
+
+        .page-hero p {
+            color: #d1d9e1;
+            max-width: 650px;
+            margin: auto;
+            font-size: 16px;
+        }
+
+
+        /* INTRODUCTION */
+
+        .biography {
+            padding: 100px 0;
+            background: var(--cream);
+        }
+
+        .biography-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 75px;
+            align-items: center;
+        }
+
+        .biography-image {
+            min-height: 530px;
+            background:
+                url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1000&q=85');
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .section-label {
+            display: block;
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .biography-text h2 {
+            font-size: clamp(34px, 4vw, 48px);
+            color: var(--navy);
+            margin-bottom: 25px;
+        }
+
+        .biography-text p {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+
+        /* PROFESSIONAL APPROACH */
+
+        .approach {
+            background: white;
+            padding: 100px 0;
+        }
+
+        .approach-heading {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .approach-heading h2 {
+            font-size: clamp(32px, 4vw, 46px);
+            color: var(--navy);
+            margin-bottom: 20px;
+        }
+
+        .approach-heading p {
+            max-width: 650px;
+            margin: auto;
+            color: var(--gray);
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .approach-card {
+            background: var(--cream);
+            padding: 38px 30px;
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+        }
+
+        .approach-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--gold);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+        }
+
+        .approach-number {
+            color: var(--gold);
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .approach-card h3 {
+            color: var(--navy);
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .approach-card p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+
+        /* VALUES */
+
+        .values {
+            padding: 100px 0;
+            background: var(--navy);
+            color: white;
+        }
+
+        .values-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .values-content h2 {
+            font-size: 45px;
+            margin-bottom: 25px;
+        }
+
+        .values-content > div:first-child p {
+            color: #c3cdd7;
+        }
+
+        .value-list {
+            display: grid;
+            gap: 28px;
+        }
+
+        .value-item {
+            border-left: 2px solid var(--gold);
+            padding-left: 22px;
+        }
+
+        .value-item h3 {
+            color: var(--gold);
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .value-item p {
+            color: #c3cdd7;
+            font-size: 14px;
+        }
+
+
+        /* CONTACT CTA */
+
+        .contact-cta {
+            padding: 90px 0;
+            text-align: center;
+            background: var(--cream);
+        }
+
+        .contact-cta h2 {
+            color: var(--navy);
+            font-size: clamp(32px, 4vw, 46px);
+            margin-bottom: 20px;
+        }
+
+        .contact-cta p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: var(--gray);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            border: 1px solid var(--gold);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--gold);
+        }
+
+
+        /* FOOTER */
+
+        footer {
+            background: #091521;
+            color: white;
+            padding: 55px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h2 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .footer-brand p {
+            color: #aeb9c4;
+            max-width: 350px;
+            font-size: 14px;
+        }
+
+        .footer-column h3 {
+            color: var(--gold);
+            font-size: 18px;
+            margin-bottom: 18px;
+        }
+
+        .footer-column a {
+            display: block;
+            color: #b9c3cc;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .footer-column a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 22px;
+            text-align: center;
+            color: #8996a3;
+            font-size: 12px;
+        }
+
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .biography-grid,
+            .values-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .approach-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 700px) {
+
+            .navbar {
+                flex-wrap: wrap;
+                padding: 20px 0;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 20px 0;
+            }
+
+            nav.show {
+                display: flex;
+            }
+
+            .page-hero {
+                padding: 80px 0;
+            }
+
+            .biography,
+            .approach,
+            .values {
+                padding: 70px 0;
+            }
+
+            .biography-image {
+                min-height: 320px;
+            }
+
+            .approach-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .values-content h2 {
+                font-size: 35px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+        }
+
+    </style>
+
 </head>
+
+
 <body>
 
-<header>
-    <h1>Biography</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">Biography</a>
-        <a href="practice.html">Practice Areas</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-</header>
 
-<section class="hero">
-    <h2>About Virgil B.Pothier</h2>
-    <p>
-       Virgil B. Pothier is a dedicated legal practitioner with expertise in 
-       Environmental Law. He graduated from  Stanford Law School Located at California and has over 15 years of experience in the legal field
-        and has worked on numerous notable cases.
-    </p>
-    <p>
-        His mission is to provide professional, ethical, and trusted legal services.
-    </p>
-</section>
+    <!-- HEADER -->
 
-<footer>
-    <p>© 2025 Virgil B.Pothier</p>
-</footer>
+    <header>
+
+        <div class="navbar">
+
+            <div class="logo">
+
+                <h1>Virgil B. Pothier</h1>
+
+                <span>Legal Practitioner</span>
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav id="mainNav">
+
+                <a href="index.html">Home</a>
+
+                <a href="about.html" class="active">Biography</a>
+
+                <a href="practice.html">Practice Areas</a>
+
+                <a href="contact.html" class="nav-contact">
+                    Contact
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <span>About the Practitioner</span>
+
+            <h2>Biography</h2>
+
+            <p>
+                A professional commitment to integrity,
+                responsibility and dedicated legal service.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BIOGRAPHY -->
+
+    <section class="biography">
+
+        <div class="container biography-grid">
+
+            <div class="biography-image"></div>
+
+            <div class="biography-text">
+
+                <span class="section-label">
+                    PROFESSIONAL PROFILE
+                </span>
+
+                <h2>
+                    Virgil B. Pothier
+                </h2>
+
+                <p>
+                    Virgil B. Pothier is a Legal Practitioner
+                    committed to professional service,
+                    responsible legal guidance and the
+                    highest standards of integrity.
+                </p>
+
+                <p>
+                    His professional approach places importance
+                    on understanding each client's concerns,
+                    communicating clearly and giving careful
+                    attention to the legal matters entrusted to him.
+                </p>
+
+                <p>
+                    Every legal matter deserves a thoughtful,
+                    responsible and professional approach.
+                    This commitment forms the foundation of
+                    his legal practice.
+                </p>
+
+                <a href="contact.html" class="btn">
+                    MAKE AN ENQUIRY
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROFESSIONAL APPROACH -->
+
+    <section class="approach">
+
+        <div class="container">
+
+            <div class="approach-heading">
+
+                <span class="section-label">
+                    PROFESSIONAL APPROACH
+                </span>
+
+                <h2>
+                    What Guides the Practice
+                </h2>
+
+                <p>
+                    A commitment to providing legal services
+                    through careful attention, professionalism
+                    and meaningful communication.
+                </p>
+
+            </div>
+
+
+            <div class="approach-grid">
+
+                <div class="approach-card">
+
+                    <div class="approach-number">01</div>
+
+                    <h3>Client Understanding</h3>
+
+                    <p>
+                        Taking time to understand the concerns,
+                        circumstances and objectives of each client.
+                    </p>
+
+                </div>
+
+
+                <div class="approach-card">
+
+                    <div class="approach-number">02</div>
+
+                    <h3>Professional Responsibility</h3>
+
+                    <p>
+                        Approaching legal matters with care,
+                        responsibility and respect for professional
+                        obligations.
+                    </p>
+
+                </div>
+
+
+                <div class="approach-card">
+
+                    <div class="approach-number">03</div>
+
+                    <h3>Clear Communication</h3>
+
+                    <p>
+                        Making legal information and processes
+                        easier for clients to understand.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VALUES -->
+
+    <section class="values">
+
+        <div class="container values-content">
+
+            <div>
+
+                <span class="section-label">
+                    CORE VALUES
+                </span>
+
+                <h2>
+                    Built on Trust and Integrity
+                </h2>
+
+                <p>
+                    The foundation of effective legal service
+                    is a strong commitment to ethical conduct,
+                    professional standards and the interests
+                    of those seeking legal assistance.
+                </p>
+
+            </div>
+
+
+            <div class="value-list">
+
+                <div class="value-item">
+
+                    <h3>Integrity</h3>
+
+                    <p>
+                        Maintaining honesty, ethical conduct
+                        and professional standards.
+                    </p>
+
+                </div>
+
+
+                <div class="value-item">
+
+                    <h3>Dedication</h3>
+
+                    <p>
+                        Giving appropriate attention and
+                        commitment to every professional matter.
+                    </p>
+
+                </div>
+
+
+                <div class="value-item">
+
+                    <h3>Excellence</h3>
+
+                    <p>
+                        Striving for quality, diligence and
+                        professionalism in legal service.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT CTA -->
+
+    <section class="contact-cta">
+
+        <div class="container">
+
+            <span class="section-label">
+                GET IN TOUCH
+            </span>
+
+            <h2>
+                Let's Discuss Your Legal Needs
+            </h2>
+
+            <p>
+                For enquiries about professional legal services,
+                please get in touch.
+            </p>
+
+            <a href="contact.html" class="btn">
+                CONTACT THE OFFICE
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <h2>Virgil B. Pothier</h2>
+
+                    <p>
+                        Legal Practitioner committed to
+                        professional service, integrity
+                        and excellence.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Quick Links</h3>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="about.html">Biography</a>
+
+                    <a href="practice.html">Practice Areas</a>
+
+                    <a href="contact.html">Contact</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Professional</h3>
+
+                    <a href="about.html">About</a>
+
+                    <a href="practice.html">Legal Services</a>
+
+                    <a href="contact.html">Make an Enquiry</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; <span id="year"></span>
+                    Virgil B. Pothier. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Automatic copyright year
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        // Mobile navigation
+
+        const menuToggle = document.getElementById("menuToggle");
+
+        const mainNav = document.getElementById("mainNav");
+
+        menuToggle.addEventListener("click", function () {
+
+            mainNav.classList.toggle("show");
+
+            const isOpen = mainNav.classList.contains("show");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+
+        });
+
+    </script>
+
 
 </body>
 </html>
